@@ -1,0 +1,105 @@
+LuaSTG-RPG-Editor
+素材来源与版权声明
+==================
+
+本文件记录编辑器、示例地图和文档使用的素材。路径均相对于项目根目录。
+第三方素材的权利归各自权利人所有。本文件不授予额外的使用或再分发权利，
+也不为编辑器源代码指定许可证。
+
+仓库不含 PIPOYA 原始图集或爱丽丝行走图，安装方法见 readme.md。
+使用 PIPOYA 素材制作并独立发布作品时，请在作品的制作人员名单
+或说明文件中保留以下来源标注。
+
+    地图图块与角色部件　ぴぽや (Pipoya)　https://pipoya.net/
+    角色制作工具　　　　CharaMEL　https://pipoya.itch.io/charamel
+
+一、地图图块和示例素材
+----------------------
+
+作者　ぴぽや (Pipoya)
+名称　FREE RPG Tileset 32x32
+来源　https://pipoya.itch.io/pipoya-rpg-tileset-32x32
+目录　resources/RPG/Pipoya RPG Tileset 32x32/
+
+此目录包含基础图块、自动图块的不同排列版本、光影图以及 SampleMap/
+中的示例图、Tiled 地图和图集文件。编辑器通过 resources/RPG/tilesets.json
+引用其中的基础图块、草地、道路、花草、墙壁、水面、瀑布和光影图集。
+
+二、爱丽丝行走图
+----------------
+
+文件　resources/RPG/Character/Alice_walk.png
+部件　ぴぽや (Pipoya) / PIPOYA FREE RPG Character Sprites 32x32
+来源　https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32
+工具　CharaMEL 0.4.0　https://pipoya.itch.io/charamel
+
+使用「ぴぽや32×32 男女」部件集和项目定制的 Alice_Dress、Alice_Bow
+部件制作。成图为 3 列、4 个朝向，每帧 32 × 32 像素。角色成图的使用条件
+取决于所用部件的许可。运行示例时可自行准备同规格的行走图。
+
+三、PIPOYA 素材的使用范围
+------------------------
+
+上述两套素材的 itch.io 发布页允许个人、商业作品使用和修改，同时限制
+素材本身的再分发与转售。将原始 PNG、TSX 或整套素材作为可提取的资源
+随编辑器或源码仓库公开发布，需单独核对适用的授权。
+
+作者另在「ぴぽや倉庫」的免费素材条款中说明了制作工具随附素材、
+库的示例数据及用户作品署名等条件，并注明有单独条款时以单独条款为准。
+如未确认当前下载版本允许随编辑器分发，请先取得许可，或让使用者从
+作者发布页自行获取相关素材。仅标注来源不能替代授权。
+
+作者主页　https://pipoya.net/
+使用条款　https://pipoya.net/sozai/terms-of-use/
+
+四、项目补充图与地图
+--------------------
+
+下列文件位于 resources/RPG/，单独列出以便与 PIPOYA 下载包区分。
+
+    ForestLight.png    林间斜光叠加图
+    Campfire.png       篝火动画
+    Furniture.png      椅子、扶手椅、宝箱等方向图
+    MusicBox.png       八音盒动画
+    Piano.png          立式钢琴侧面和背面
+    Well.png           水井摆件，当前未在 tilesets.json 中登记
+
+这些是项目目录中的补充图，未找到逐项的外部来源或独立授权记录。
+家具及钢琴的部分朝向在配置中搭配 PIPOYA 基础图块使用。发布组合素材时，
+请同时核对这些基础图块的使用条件。
+
+MapEditor/userdata/ 中的 home.json、forest.json、map.json 等为项目地图数据。
+docs/editor.jpg 和 docs/forest.jpg 分别为编辑器和 LuaSTG 接入示例的实机截图。
+地图布局、配置和截图中使用的图块、角色及字体仍适用各自的许可。
+
+五、编辑器界面字体
+------------------
+
+文件　resources/Font/jnbbh-Bold.ttf
+名称　荆南波波黑 Bold，版本 1.800
+设计　荆南字坊
+字体文件内的版权记录
+    (c) 2020 光谷字造创意有限公司
+    (c) Copyright Shanghai Etrump Information Technology Co.
+
+字体发布与版本说明　https://www.maoken.com/freefonts/14257.html
+作者发布说明　　　　https://mp.weixin.qq.com/s/xpYgaSMOPfGTpsXxs6P16Q
+
+据字体版本说明，自 1.70 版起采用 SIL Open Font License 1.1。
+随字体分发时请一并保留版权声明和许可文本。
+本地许可　resources/Font/OFL.txt
+许可原文　https://openfontlicense.org/open-font-license-official-text/
+
+六、外部运行组件
+----------------
+
+LuaSTGSub.exe　LuaSTG Sub 0.21.103.0
+Copyright 2020-2025 璀境石
+项目主页　https://github.com/Legacy-LuaSTG-Engine/LuaSTG-Sub
+
+d3dcompiler_47.dll　Microsoft Direct3D HLSL Compiler
+xaudio2_9redist.dll　Microsoft XAudio 2.9 Redistributable
+© Microsoft Corporation. All rights reserved.
+
+运行组件由使用者自行安装，以上版本信息取自本地开发环境。分发这些组件时，
+请遵循相应版本的引擎和运行库许可。

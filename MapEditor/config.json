@@ -1,0 +1,26 @@
+{
+    "file_system": {
+        "resources": [
+            {
+                "name": "editor",
+                "type": "directory",
+                "path": "./"
+            },
+            {
+                "name": "art",
+                "type": "directory",
+                "path": "../resources/"
+            }
+        ],
+        "user": "userdata/"
+    },
+    "window": {
+        "title": "Hatta Map Editor"
+    },
+    "graphics_system": {
+        "width": 1440,
+        "height": 810,
+        "fullscreen": false,
+        "allow_software_device": true
+    }
+}

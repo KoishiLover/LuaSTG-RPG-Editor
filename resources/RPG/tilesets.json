@@ -1,0 +1,807 @@
+{
+  "base_path": "RPG/",
+  "default": "base",
+  "tilesets": [
+    {
+      "id": "base",
+      "display_name": "基础图块",
+      "name": "[Base]BaseChip_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[Base]BaseChip_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 133,
+      "tile_count": 1064,
+      "stamps": [
+        {"name": "浅绿树", "x": 0, "y": 1, "w": 2, "h": 2, "block": {"x": 0.75, "y": 1.5, "w": 0.5, "h": 0.5}},
+        {"name": "深绿树", "x": 2, "y": 1, "w": 2, "h": 2, "block": {"x": 0.75, "y": 1.5, "w": 0.5, "h": 0.5}},
+        {"name": "秋树", "x": 4, "y": 1, "w": 2, "h": 2, "block": {"x": 0.75, "y": 1.5, "w": 0.5, "h": 0.5}},
+        {"name": "枯树", "x": 6, "y": 1, "w": 2, "h": 2, "block": {"x": 0.75, "y": 1.5, "w": 0.5, "h": 0.5}},
+        {"name": "横木", "x": 6, "y": 5, "w": 2, "h": 1},
+        {"name": "竖木", "x": 7, "y": 7, "w": 1, "h": 2},
+        {"name": "公告板", "x": 6, "y": 28, "w": 2, "h": 2},
+        {"name": "喷泉", "x": 0, "y": 116, "w": 3, "h": 3}
+      ]
+    },
+    {
+      "id": "grass",
+      "display_name": "草地",
+      "name": "[A]Grass_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[A]Grass_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 66,
+      "tile_count": 528
+    },
+    {
+      "id": "dirt",
+      "display_name": "道路",
+      "name": "[A]Dirt_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[A]Dirt_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 42,
+      "tile_count": 336
+    },
+    {
+      "id": "flower",
+      "display_name": "花草",
+      "name": "[A]Flower_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[A]Flower_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 12,
+      "tile_count": 96,
+      "tsx_tile_count": 48
+    },
+    {
+      "id": "wall_up",
+      "display_name": "墙壁",
+      "name": "[A]Wall-Up_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[A]Wall-Up_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 12,
+      "tile_count": 96
+    },
+    {
+      "id": "water",
+      "display_name": "水面",
+      "name": "[A]Water_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[A]Water_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 64,
+      "rows": 48,
+      "tile_count": 3072,
+      "animation": {"stride": 8, "interval": 6},
+      "terrains": [
+        {
+          "id": 0,
+          "name": "water1",
+          "tile": 70
+        },
+        {
+          "id": 1,
+          "name": "water2",
+          "tile": 454
+        },
+        {
+          "id": 2,
+          "name": "water3",
+          "tile": 838
+        },
+        {
+          "id": 3,
+          "name": "water4",
+          "tile": 1222
+        },
+        {
+          "id": 4,
+          "name": "waterway1",
+          "tile": 1606
+        },
+        {
+          "id": 5,
+          "name": "waterway2",
+          "tile": 1990
+        },
+        {
+          "id": 6,
+          "name": "waterway3",
+          "tile": 2374
+        },
+        {
+          "id": 7,
+          "name": "wave",
+          "tile": 2758
+        }
+      ],
+      "terrain_corners": {
+        "5": [
+          -1,
+          -1,
+          -1,
+          0
+        ],
+        "6": [
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "7": [
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "69": [
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "71": [
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "133": [
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "134": [
+          0,
+          0,
+          -1,
+          -1
+        ],
+        "135": [
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "196": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "197": [
+          0,
+          0,
+          -1,
+          0
+        ],
+        "260": [
+          0,
+          -1,
+          0,
+          0
+        ],
+        "261": [
+          -1,
+          0,
+          0,
+          0
+        ],
+        "389": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "390": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "391": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "453": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "455": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "517": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "518": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "519": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "580": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "581": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "644": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "645": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "773": [
+          -1,
+          -1,
+          -1,
+          2
+        ],
+        "774": [
+          -1,
+          -1,
+          2,
+          2
+        ],
+        "775": [
+          -1,
+          -1,
+          2,
+          -1
+        ],
+        "837": [
+          -1,
+          2,
+          -1,
+          2
+        ],
+        "839": [
+          2,
+          -1,
+          2,
+          -1
+        ],
+        "901": [
+          -1,
+          2,
+          -1,
+          -1
+        ],
+        "902": [
+          2,
+          2,
+          -1,
+          -1
+        ],
+        "903": [
+          2,
+          -1,
+          -1,
+          -1
+        ],
+        "964": [
+          2,
+          2,
+          2,
+          -1
+        ],
+        "965": [
+          2,
+          2,
+          -1,
+          2
+        ],
+        "1028": [
+          2,
+          -1,
+          2,
+          2
+        ],
+        "1029": [
+          -1,
+          2,
+          2,
+          2
+        ],
+        "1157": [
+          -1,
+          -1,
+          -1,
+          3
+        ],
+        "1158": [
+          -1,
+          -1,
+          3,
+          3
+        ],
+        "1159": [
+          -1,
+          -1,
+          3,
+          -1
+        ],
+        "1221": [
+          -1,
+          3,
+          -1,
+          3
+        ],
+        "1223": [
+          3,
+          -1,
+          3,
+          -1
+        ],
+        "1285": [
+          -1,
+          3,
+          -1,
+          -1
+        ],
+        "1286": [
+          3,
+          3,
+          -1,
+          -1
+        ],
+        "1287": [
+          3,
+          -1,
+          -1,
+          -1
+        ],
+        "1348": [
+          3,
+          3,
+          3,
+          -1
+        ],
+        "1349": [
+          3,
+          3,
+          -1,
+          3
+        ],
+        "1412": [
+          3,
+          -1,
+          3,
+          3
+        ],
+        "1413": [
+          -1,
+          3,
+          3,
+          3
+        ],
+        "1541": [
+          -1,
+          -1,
+          -1,
+          4
+        ],
+        "1542": [
+          -1,
+          -1,
+          4,
+          4
+        ],
+        "1543": [
+          -1,
+          -1,
+          4,
+          -1
+        ],
+        "1605": [
+          -1,
+          4,
+          -1,
+          4
+        ],
+        "1607": [
+          4,
+          -1,
+          4,
+          -1
+        ],
+        "1669": [
+          -1,
+          4,
+          -1,
+          -1
+        ],
+        "1670": [
+          4,
+          4,
+          -1,
+          -1
+        ],
+        "1671": [
+          4,
+          -1,
+          -1,
+          -1
+        ],
+        "1732": [
+          4,
+          4,
+          4,
+          -1
+        ],
+        "1733": [
+          4,
+          4,
+          -1,
+          4
+        ],
+        "1796": [
+          4,
+          -1,
+          4,
+          4
+        ],
+        "1797": [
+          -1,
+          4,
+          4,
+          4
+        ],
+        "1925": [
+          -1,
+          -1,
+          -1,
+          5
+        ],
+        "1926": [
+          -1,
+          -1,
+          5,
+          5
+        ],
+        "1927": [
+          -1,
+          -1,
+          5,
+          -1
+        ],
+        "1989": [
+          -1,
+          5,
+          -1,
+          5
+        ],
+        "1991": [
+          5,
+          -1,
+          5,
+          -1
+        ],
+        "2053": [
+          -1,
+          5,
+          -1,
+          -1
+        ],
+        "2054": [
+          5,
+          5,
+          -1,
+          -1
+        ],
+        "2055": [
+          5,
+          -1,
+          -1,
+          -1
+        ],
+        "2116": [
+          5,
+          5,
+          5,
+          -1
+        ],
+        "2117": [
+          5,
+          5,
+          -1,
+          5
+        ],
+        "2180": [
+          5,
+          -1,
+          5,
+          5
+        ],
+        "2181": [
+          -1,
+          5,
+          5,
+          5
+        ],
+        "2309": [
+          -1,
+          -1,
+          -1,
+          6
+        ],
+        "2310": [
+          -1,
+          -1,
+          6,
+          6
+        ],
+        "2311": [
+          -1,
+          -1,
+          6,
+          -1
+        ],
+        "2373": [
+          -1,
+          6,
+          -1,
+          6
+        ],
+        "2375": [
+          6,
+          -1,
+          6,
+          -1
+        ],
+        "2437": [
+          -1,
+          6,
+          -1,
+          -1
+        ],
+        "2438": [
+          6,
+          6,
+          -1,
+          -1
+        ],
+        "2439": [
+          6,
+          -1,
+          -1,
+          -1
+        ],
+        "2500": [
+          6,
+          6,
+          6,
+          -1
+        ],
+        "2501": [
+          6,
+          6,
+          -1,
+          6
+        ],
+        "2564": [
+          6,
+          -1,
+          6,
+          6
+        ],
+        "2565": [
+          -1,
+          6,
+          6,
+          6
+        ],
+        "2693": [
+          -1,
+          -1,
+          -1,
+          7
+        ],
+        "2694": [
+          -1,
+          -1,
+          7,
+          7
+        ],
+        "2695": [
+          -1,
+          -1,
+          7,
+          -1
+        ],
+        "2757": [
+          -1,
+          7,
+          -1,
+          7
+        ],
+        "2759": [
+          7,
+          -1,
+          7,
+          -1
+        ],
+        "2821": [
+          -1,
+          7,
+          -1,
+          -1
+        ],
+        "2822": [
+          7,
+          7,
+          -1,
+          -1
+        ],
+        "2823": [
+          7,
+          -1,
+          -1,
+          -1
+        ],
+        "2884": [
+          7,
+          7,
+          7,
+          -1
+        ],
+        "2885": [
+          7,
+          7,
+          -1,
+          7
+        ],
+        "2948": [
+          7,
+          -1,
+          7,
+          7
+        ],
+        "2949": [
+          -1,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "id": "waterfall",
+      "display_name": "瀑布",
+      "name": "[A]WaterFall_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/[A]WaterFall_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 32,
+      "rows": 18,
+      "tile_count": 576,
+      "animation": {"stride": 8, "interval": 6}
+    },
+    {
+      "id": "light_shadow",
+      "display_name": "光影",
+      "name": "LightShadow_pipo",
+      "image": "Pipoya RPG Tileset 32x32/SampleMap/LightShadow_pipo.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 6,
+      "tile_count": 48,
+      "background_color": "#005500"
+    },
+    {
+      "id": "forest_light",
+      "display_name": "林间斜光",
+      "name": "ForestLight",
+      "image": "ForestLight.png",
+      "additive_alpha": 200,
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 12,
+      "rows": 10,
+      "tile_count": 120,
+      "stamps": [
+        {"name": "林间斜光", "x": 0, "y": 0, "w": 12, "h": 10, "placement": "tile"}
+      ]
+    },
+    {
+      "id": "campfire",
+      "display_name": "篝火",
+      "name": "Campfire",
+      "image": "Campfire.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 1,
+      "tile_count": 8,
+      "placement": "object",
+      "animation": {"stride": 1, "interval": 6}
+    },
+    {
+      "id": "furniture",
+      "display_name": "四向家具",
+      "name": "Furniture",
+      "image": "Furniture.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 3,
+      "rows": 15,
+      "tile_count": 45,
+      "facings": [
+        {"name": "木茶椅", "down": "furniture:0", "left": "furniture:3", "up": "furniture:4", "right": "furniture:5"},
+        {"name": "红茶椅", "down": "furniture:1", "left": "furniture:6", "up": "furniture:7", "right": "furniture:8"},
+        {"name": "蓝茶椅", "down": "furniture:2", "left": "furniture:9", "up": "furniture:10", "right": "furniture:11"},
+        {"name": "木扶手椅", "h": 2, "down": "base:811", "left": "furniture:12", "up": "furniture:13", "right": "furniture:14"},
+        {"name": "王座", "h": 2, "down": "base:812", "left": "furniture:18", "up": "furniture:19", "right": "furniture:20"},
+        {"name": "立式钢琴", "w": 2, "h": 2, "side_width": 1, "down": "base:843", "left": "piano:0", "up": "piano:1", "right": "piano:3", "block": {"x": 0, "y": 0.75, "w": 2, "h": 1.25}},
+        {"name": "红宝箱", "down": "base:862", "left": "furniture:24", "up": "furniture:25", "right": "furniture:26"},
+        {"name": "红宝箱·开", "down": "base:870", "left": "furniture:27", "up": "furniture:28", "right": "furniture:29"},
+        {"name": "金宝箱", "down": "base:863", "left": "furniture:30", "up": "furniture:31", "right": "furniture:32"},
+        {"name": "金宝箱·开", "down": "base:871", "left": "furniture:33", "up": "furniture:34", "right": "furniture:35"},
+        {"name": "铁宝箱", "down": "base:861", "left": "furniture:36", "up": "furniture:37", "right": "furniture:38"},
+        {"name": "铁宝箱·开", "down": "base:869", "left": "furniture:39", "up": "furniture:40", "right": "furniture:41"},
+        {"name": "小宝箱", "down": "base:993", "left": "furniture:42", "up": "furniture:43", "right": "furniture:44"}
+      ]
+    },
+    {
+      "id": "music_box",
+      "display_name": "八音盒",
+      "name": "MusicBox",
+      "image": "MusicBox.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 8,
+      "rows": 1,
+      "tile_count": 8,
+      "placement": "object",
+      "animation": {"stride": 1, "interval": 15}
+    },
+    {
+      "id": "piano",
+      "display_name": "钢琴侧面与背面",
+      "name": "Piano",
+      "image": "Piano.png",
+      "tile_width": 32,
+      "tile_height": 32,
+      "columns": 4,
+      "rows": 2,
+      "tile_count": 8,
+      "source_only": true
+    }
+  ]
+}

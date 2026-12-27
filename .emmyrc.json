@@ -1,0 +1,23 @@
+{
+  "diagnostics": {
+    "disable": [
+      "undefined-global",
+      "need-check-nil",
+      "undefined-field",
+      "inject-field",
+      "assign-type-mismatch",
+      "param-type-mismatch",
+      "unnecessary-if",
+      "redundant-parameter"
+    ]
+  },
+  "workspace": {
+    "workspaceRoots": [
+      "MapEditor",
+      "."
+    ]
+  },
+  "runtime": {
+    "version": "LuaJIT"
+  }
+}

@@ -1,0 +1,15 @@
+# PIPOYA 本地素材和下载包，安装方法见 readme.md
+/resources/RPG/Pipoya RPG Tileset 32x32/
+/resources/RPG/Character/Alice_walk.png
+Pipoya RPG Tileset 32x32.zip
+CharaMEL ver.*.zip
+
+# 本地运行记录和临时地图
+engine.log
+/MapEditor/userdata/*.bak
+/MapEditor/userdata/恢复-*.json
+
+# 运行组件由使用者从 LuaSTG Sub 获取
+/LuaSTGSub.exe
+/d3dcompiler_47.dll
+/xaudio2_9redist.dll
